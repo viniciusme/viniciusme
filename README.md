@@ -1,6 +1,6 @@
 # Vinicius Mendes
 
-**Senior AI Engineer & Full Stack** · LLMs, RAG e agentes de IA · Python · FastAPI · NestJS · Next.js · TypeScript
+**Senior AI Engineer & Full Stack** · LLMs, RAG e agentes de IA · Python · FastAPI · NestJS · Next.js · TypeScript<br>
 Co-fundador da Arca Jurídica e da Bywork · Uberlândia, MG · trabalho remoto
 
 Projeto, construo e coloco em produção sistemas com LLMs que resolvem problemas reais de negócio, do backend ao frontend e da infraestrutura à observabilidade. São 18 anos em tecnologia: comecei no suporte, em redes e na administração de servidores Linux e Windows, e há 6 anos desenvolvo software.
