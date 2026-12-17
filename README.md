@@ -1,52 +1,55 @@
-### Olá! Eu sou o Vinicius Mendes, desenvolvedor web full stack! 👋
-<br>
+# Vinicius Mendes
 
-- 🔭 Desenvolvedor em ascensão nos dias atuais trabalhando atualmente como Desenvolvedor Web Full Stack Pleno ...
-- 👨‍🎓 Graduado no curso Superior de Tecnologia em Empreendedorismo ...
-- 👨‍🎓 Pós-Graduação em Desenvolvimento Web Full Stack ...
-- 👨‍🎓 Pós-graduação em Inteligência Artificial com ênfase em Machine Learning ...
-- 😍 Apaixonado por tecnologia ...
-<br>
-<br>
-<div align="center">
-  <a href="https://github.com/viniciusme">
-  <img height="180em" src="https://wm-github-readme-stats.vercel.app/api?username=viniciusme&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://wm-github-readme-stats.vercel.app/api/top-langs/?username=viniciusme&layout=compact&langs_count=7&theme=tokyonight"/>
-</div>
-<br>
+**Senior AI Engineer & Full Stack** · LLMs, RAG e agentes de IA · Python · FastAPI · NestJS · Next.js · TypeScript
+Co-fundador da Arca Jurídica e da Bywork · Uberlândia, MG · trabalho remoto
 
- [![trophy](https://github-profile-trophy.vercel.app/?username=viniciusme&theme=onedark&margin-w=13)](https://github.com/viniciusme/github-profile-trophy)
- 
-<br>
-<div style="display: inline_block" align="center"><br>
-  <img align="center" alt="vinimendes-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="vinimendes-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="vinimendes-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="vinimendes-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="vinimendes-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="vinimendes-bootstrap" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
-  <img align="center" alt="vinimendes-git" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-  <img align="center" alt="vinimendes-linux" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-  <img align="center" alt="vinimendes-mysql" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" />
-  <img align="center" alt="vinimendes-docker" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
-  <img align="center" alt="vinimendes-nextjs" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
-  <img align="center" alt="vinimendes-nodejs" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
-  <img align="center" alt="vinimendes-npm" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" />
-  <img align="center" alt="vinimendes-php" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
-  <img align="center" alt="vinimendes-vscode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" />
-  <img align="center" alt="vinimendes-vscode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
-  <img align="center" alt="vinimendes-vscode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" />
-  
-</div>
-  
-  ##
- 
-<div> 
-  <!--<a href="https://www.youtube.com/channel/UC_-uuuZbY0AAt9CViNzvc-Q" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>-->
-  <a href="https://www.instagram.com/vinimendes_developer/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
- 	<!--<a href="https://www.twitch.tv/rafaballerinii" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>-->
- <!--<a href="https://discord.gg/wagxzStdcR" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a>-->
-  <a href = "mailto:vinimendesdev@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/viniciusmendesrodrigues/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target=" _blank"></a>
-  <a href="https://vinimendesdev.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/website-000000?style=for-the-badge&logo=About.me&logoColor=white" target=" _blank"></a> 
-</div>
+Projeto, construo e coloco em produção sistemas com LLMs que resolvem problemas reais de negócio, do backend ao frontend e da infraestrutura à observabilidade. São 18 anos em tecnologia: comecei no suporte, em redes e na administração de servidores Linux e Windows, e há 6 anos desenvolvo software.
+
+---
+
+### 🔭 O que estou construindo
+
+**Arca Jurídica**: SaaS jurídico com IA nativa, em pré-lançamento.
+- Três serviços: core em **NestJS + Prisma**, microsserviço de IA em **Python/FastAPI** e web em **Next.js + Tailwind + shadcn/ui**.
+- **PostgreSQL** multi-tenant com **RLS** e **pgvector**; filas com **BullMQ + Redis**; observabilidade com **Sentry** e logs estruturados.
+- Pipeline anti-alucinação que verifica citações jurídicas antes de entregar a resposta.
+- Infra própria: VPS com **Docker Compose** e **Cloudflare Tunnel** (sem nenhuma porta aberta); CI/CD no **GitHub Actions** com testes, e2e, testes de RLS e varredura de segredos.
+
+**Gestão autônoma de chips M2M**: cruza dois sistemas legados com a API da operadora e decide, linha por linha, se mantém, troca de plano ou cancela. O cliente mediu **R$ 1,2 milhão economizado** depois de 1 ano de uso.
+
+**ByTalk.AI**: atendimento híbrido IA + humano no WhatsApp, com orquestrador e agentes especializados (Python, FastAPI, APIs da Anthropic e da OpenAI, Redis).
+
+**Inspira Print**: ERP SaaS multi-tenant para gráficas (NestJS, Prisma, PostgreSQL e Next.js).
+
+> Os repositórios desses projetos são privados, porque têm código de produto e de clientes. Mostro a arquitetura e trechos de código numa conversa técnica.
+
+---
+
+### 🧭 Como eu trabalho
+
+- Decisões de arquitetura documentadas antes do código.
+- Segurança e LGPD desde o desenho; saída de LLM sempre validada por schema.
+- Testes automatizados, CI/CD e contrato de API documentado (Swagger/OpenAPI).
+- Metodologias ágeis (Scrum e Kanban): entregas em ciclos curtos, validadas por quem usa o produto.
+- Engenharia assistida por IA, com agentes especializados e gates de qualidade.
+
+---
+
+### 🛠️ Stack
+
+| Área | Tecnologias |
+|---|---|
+| IA | APIs Anthropic e OpenAI · LangGraph · LangChain · RAG · pgvector · agentes de IA · n8n |
+| Backend | Python · FastAPI · Pydantic · Node.js · NestJS · Prisma · BullMQ |
+| Frontend | TypeScript · React · Next.js · Tailwind CSS · shadcn/ui |
+| Dados | PostgreSQL · Supabase · Redis |
+| Infra | Docker · Linux · VPS · Cloudflare · GitHub Actions · Sentry |
+
+---
+
+### 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viniciusmendesrodrigues/)
+[![Site](https://img.shields.io/badge/Site-070B14?style=for-the-badge&logo=vercel&logoColor=F5A524)](https://vinicius-mendes-ai.vercel.app/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/viniciusmendes.ai/)
+[![E-mail](https://img.shields.io/badge/E--mail-3DDC97?style=for-the-badge&logo=gmail&logoColor=070B14)](mailto:vinimendesdev@gmail.com)
